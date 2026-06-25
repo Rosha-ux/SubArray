@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-int main() {
+int main() {                               // With Extra Space
     int original[] = {1, 2, 3, 4, 5};
     int n = sizeof(original) / sizeof(int);   // n = 5
 
